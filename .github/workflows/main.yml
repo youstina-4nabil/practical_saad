@@ -1,1 +1,21 @@
+name: GitHub Actions Demo
+on: [push ,pull_request]
+
+jobs:
+  Explore-Github-actions:
+    runs-on: ubuntu-latest
+    steps:
+      - name: print the triggering event
+        run: echo "the job was triggered by ${{github.event_name}}."
+      - name: print the os of the runner
+        run: echo "this job is running on a ${{runner.os}} server"
+      - name: list files in the repositry
+        run: ls ${{github.workspace}}
+      - name: checkout repostrory code action
+        uses: actions/checkout@v4
+      
+
+
+  
+
 
